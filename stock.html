@@ -1,0 +1,8 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>تحليل السهم</title>
+<style>body{font-family:Arial;background:#f5f7f8;margin:0}.wrap{max-width:850px;margin:auto;padding:18px}.box{background:white;border-radius:16px;padding:18px;margin:12px 0}.back{display:inline-block;margin-bottom:10px}.tag{display:inline-block;padding:8px 12px;border-radius:10px;background:#e8f7f1;margin:4px}</style></head><body><div class="wrap">
+<a class="back" href="index.html">← رجوع</a><div class="box"><h1 id="title"></h1><p>صفحة التحليل المتقدمة</p><div class="tag">السعر اللحظي: يحتاج API</div><div class="tag">السيولة: تحتاج API</div><div class="tag">حجم التداول: يحتاج API</div><div class="tag">الأخبار والإفصاحات: تحتاج مصدر مباشر</div></div>
+<div class="box"><h2>التحليل الفني</h2><p>1د • 5د • 15د • 30د • 1س • 3س • 6س • 12س • يومي • أسبوعي • شهري • سنوي</p><p>سيتم حساب RSI / MACD / المتوسطات / الدعم والمقاومة / أنماط الشموع بعد ربط بيانات OHLC الحية.</p></div>
+<div class="box"><h2>القيمة العادلة</h2><p>مقارنة السعر بالقيمة العادلة تحتاج القوائم المالية المحدثة. لا يتم إصدار «اشترِ/لا تشترِ» من بيانات تجريبية.</p></div>
+</div><script>
+const p=new URLSearchParams(location.search); const t=p.get('ticker')||''; document.getElementById('title').textContent='تحليل '+t;
+</script></body></html>
